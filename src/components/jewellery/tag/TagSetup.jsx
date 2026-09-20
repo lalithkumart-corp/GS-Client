@@ -147,7 +147,7 @@ const TagSetup = () => {
                             {labelStr}
                         </label>
                     </div>
-                    <div ref={printPreviewContentRef}>
+                    <div ref={aTemplate.template_id == selectedTemplateId ? printPreviewContentRef : null}>
                         <TagTemplateRenderer 
                             // ref={(el)=>{
                             //     if(checked) selectedTagRef=el;

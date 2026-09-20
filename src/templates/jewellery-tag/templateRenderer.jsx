@@ -7,6 +7,7 @@ import Template4 from './template4/Template4';
 import Template5 from './template5/Template5';
 import Template6 from './template6/Template6';
 import Template7 from './template7/Template7';
+import Template8 from './template8/Template8';
 import { getJewelleryTagTemplateSettings } from '../../core/storage';
 
 export default class TemplateRenderer extends Component {
@@ -52,6 +53,9 @@ export default class TemplateRenderer extends Component {
                 break;
             case 7:
                 theDom.push(<Template7 {...tag} />);
+                break;
+            case 8:
+                theDom.push(<Template8 {...tag} />);
                 break;
             default:
                 theDom.push(<Template1 {...tag} />);
