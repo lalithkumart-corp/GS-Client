@@ -17,7 +17,7 @@ export default class AddStock extends Component {
     render() {
         return (
             <Container>
-                <Tabs defaultActiveKey="billing" className="gs-tabs">
+                <Tabs defaultActiveKey="tagSetup" className="gs-tabs">
                     <Tab eventKey="metalManager" title="Metal Manager">
                         <MetalManager />
                     </Tab>

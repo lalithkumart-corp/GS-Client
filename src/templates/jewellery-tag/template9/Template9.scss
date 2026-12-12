@@ -1,0 +1,70 @@
+.jewellery-tag-template-9-label {
+    width: 238px;
+    height: 41.5px;
+    overflow: hidden;
+    box-sizing: border-box;
+    background-color: lightgray;
+    font-family: system-ui, sans-serif;
+    color: #000;
+    font-weight: 1000;
+    font-size: 11px;
+    line-height: 7px;
+    position: relative;
+
+    .label-content-section {
+        display: flex;
+        width: 238px;
+        height: 41.5px;
+        box-sizing: border-box;
+    }
+
+    .tag-body {
+        display: flex;
+        flex: 0 0 124px;
+        width: 124px;
+        height: 41.5px;
+        box-sizing: border-box;
+    }
+
+    .tag-half {
+        flex: 0 0 62px;
+        width: 62px;
+        height: 41.5px;
+        min-width: 0;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        overflow: hidden;
+        padding: 0 3px;
+        text-align: center;
+    }
+
+    .tag-stem {
+        flex: 0 0 114px;
+        height: 41.5px;
+    }
+
+    .tag-row {
+        width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        line-height: 1.1;
+        text-transform: uppercase;
+    }
+
+    .tag-row-title {
+        height: 12px;
+        line-height: 12px;
+        font-size: 10px;
+        font-weight: 700;
+    }
+
+    .tag-row-value {
+        height: 16px;
+        line-height: 16px;
+        font-size: 13px;
+        font-weight: 700;
+    }
+}
